@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FeedForward | Modern Food Waste Management</title>
+    <meta name="description"
+        content="FeedForward is a premium NGO dedicated to reducing food waste and feeding the hungry through modern, high-tech community solutions.">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Syne:wght@700;800&display=swap"
+        rel="stylesheet">
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="mesh-background"></div>
+
+    <div class="app-container">
+        <!-- Floating Counter Card -->
+        <div class="floating-counter glass-card animate-float">
+            <div class="counter-icon">
+                <i data-lucide="leaf"></i>
+            </div>
+            <div class="counter-content">
+                <span class="counter-value">1,240 Kg</span>
+                <span class="counter-label">Saved to date</span>
+            </div>
+        </div>
+
+        <header>
+            <nav class="glass-nav">
+                <div class="logo">
+                    <div class="logo-orb"></div>
+                    <i data-lucide="recycle" class="logo-icon"></i>
+                    <h1>FeedForward</h1>
+                </div>
+
+                <div class="tabs-container glass-tabs">
+                    <button class="tab-btn active" data-tab="donate">
+                        <i data-lucide="heart"></i>
+                        <span>Donate Food</span>
+                    </button>
+                    <button class="tab-btn" data-tab="request">
+                        <i data-lucide="utensils"></i>
+                        <span>Request Meal</span>
+                    </button>
+                    <button class="tab-btn" data-tab="impact">
+                        <i data-lucide="map-pin"></i>
+                        <span>Impact Map</span>
+                    </button>
+                </div>
+
+                <div class="nav-actions">
+                    <button class="btn-primary pulse-btn">
+                        Get Involved
+                    </button>
+                </div>
+            </nav>
+        </header>
+
+        <main id="tab-content-area">
+            <!-- Donate Tab -->
+            <section class="tab-content active" id="donate">
+                <div class="hero-content glass-card">
+                    <div class="text-group">
+                        <div class="badge">Sustainability First</div>
+                        <h2>Share the Surplus.<br><span>End the Hunger.</span></h2>
+                        <p>Join our mission to redirect perfectly good food from landfills to the plates of those who
+                            need it most. Every donation makes a massive impact.</p>
+                        <div class="action-grid">
+                            <div class="info-item">
+                                <i data-lucide="truck"></i>
+                                <span>Free Pickup</span>
+                            </div>
+                            <div class="info-item">
+                                <i data-lucide="shield-check"></i>
+                                <span>Safe Handling</span>
+                            </div>
+                        </div>
+                        <div class="card-action">
+                            <button class="cta-large">Schedule a Donation</button>
+                        </div>
+                    </div>
+                    <div class="hero-image-wrapper">
+                        <img src="hero_food_sustainability.png" alt="Fresh sustainable food" class="hero-img">
+                        <div class="img-glass-overlay"></div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Request Tab -->
+            <section class="tab-content" id="request">
+                <div class="hero-content glass-card">
+                    <div class="text-group">
+                        <div class="badge">Community Support</div>
+                        <h2>Nourishment<br><span>Within Reach.</span></h2>
+                        <p>We believe no one should go to bed hungry. Request a meal for yourself, your family, or your
+                            community organization through our streamlined network.</p>
+                        <div class="steps-list">
+                            <div class="step">
+                                <span class="step-num">01</span>
+                                <div class="step-text">
+                                    <strong>Request</strong>
+                                    <p>Fill the request form</p>
+                                </div>
+                            </div>
+                            <div class="step">
+                                <span class="step-num">02</span>
+                                <div class="step-text">
+                                    <strong>Verify</strong>
+                                    <p>Get verified instantly</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="card-action">
+                            <button class="cta-large secondary">Request Help</button>
+                        </div>
+                    </div>
+                    <div class="graphic-placeholder">
+                        <div class="blob-animation"></div>
+                        <i data-lucide="utensils" class="giant-icon"></i>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Impact Tab -->
+            <section class="tab-content" id="impact">
+                <div class="hero-content glass-card">
+                    <div class="text-group">
+                        <div class="badge">Real-time Data</div>
+                        <h2>Mapping Our<br><span>Global Footprint.</span></h2>
+                        <p>Transparency is at our core. Track real-time distribution and see how your contributions are
+                            transforming communities across the globe.</p>
+                        <div class="stats-grid">
+                            <div class="stat-card">
+                                <h3>50+</h3>
+                                <p>City Hubs</p>
+                            </div>
+                            <div class="stat-card">
+                                <h3>12k+</h3>
+                                <p>Active Donors</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="map-placeholder">
+                        <div class="map-dots"></div>
+                        <div class="map-overlay">
+                            <i data-lucide="globe" class="map-icon"></i>
+                            <span>Interactive Map Loading...</span>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </main>
+
+        <section class="partners-strip">
+            <span>TRUSTED BY GLOBAL PARTNERS</span>
+            <div class="partner-logos">
+                <i data-lucide="apple"></i>
+                <i data-lucide="cloud"></i>
+                <i data-lucide="wind"></i>
+                <i data-lucide="umbrella"></i>
+            </div>
+        </section>
+
+        <footer class="glass-footer">
+            <p>&copy; 2026 FeedForward Foundation. All rights reserved.</p>
+            <div class="social-links">
+                <i data-lucide="instagram"></i>
+                <i data-lucide="twitter"></i>
+                <i data-lucide="facebook"></i>
+            </div>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+    <script>
+        // Initialize Lucide icons
+        lucide.createIcons();
+    </script>
+</body>
+
+</html>
